@@ -1,7 +1,7 @@
 <a href="https://h4ch1.net">
   <picture>
     <source media="(max-width: 600px)" srcset="images/banner-phone.jpg">
-    <img src="images/banner.jpg" width="840" alt="3D render of a network switch with a row of black patch cables and one green one. Links to h4ch1.net.">
+    <img src="images/banner.jpg" width="840" alt="3D render of my team's LEGO rover on a dark floor, with its route glowing green behind it. Links to h4ch1.net.">
   </picture>
 </a>
 
