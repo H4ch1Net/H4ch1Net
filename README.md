@@ -1,11 +1,9 @@
 <a href="https://h4ch1.net">
   <picture>
-    <source media="(max-width: 600px)" srcset="panel/narrow.svg">
-    <img src="panel/wide.svg" width="840" alt="A network switch with one port for each of eight repos: sentryd, lunar-nav, Recurse, Argus, switch-vis, KS Light, Bagley and Nexus. A light on each port shows how recent the last push was.">
+    <source media="(max-width: 600px)" srcset="images/banner-phone.jpg">
+    <img src="images/banner.jpg" width="840" alt="3D render of a network switch with a row of black patch cables and one green one. Links to h4ch1.net.">
   </picture>
 </a>
-
-<sub>Green: pushed in the last three months, blinking if it was this week. Amber: in the last year. [A small script](panel/panel.py) redraws it every day.</sub>
 
 I'm Mauro, a computer science student and an IT apprentice in the systems administration rotation at a regional healthcare system. On my own time I build open-source security and network tools, and I'm looking for software engineering roles.
 
