@@ -1,72 +1,40 @@
-<div align="center">
+<a href="https://h4ch1.net">
+  <picture>
+    <source media="(max-width: 600px)" srcset="panel/narrow.svg">
+    <img src="panel/wide.svg" width="840" alt="A network switch with one port for each of eight repos: sentryd, lunar-nav, Recurse, Argus, switch-vis, KS Light, Bagley and Nexus. A light on each port shows how recent the last push was.">
+  </picture>
+</a>
 
-**h4ch1**
+<sub>Green: pushed in the last three months, blinking if it was this week. Amber: in the last year. [A small script](panel/panel.py) redraws it every day.</sub>
 
-[![Portfolio](https://img.shields.io/badge/h4ch1.net-000000?style=flat&logo=vercel&logoColor=00E38C)](https://h4ch1.net)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/mauro-hernandez-rico)
-[![Email](https://img.shields.io/badge/h4ch1net@gmail.com-333333?style=flat&logo=gmail&logoColor=white)](mailto:h4ch1net@gmail.com)
+I'm Mauro, a computer science student and an IT apprentice in the systems administration rotation at a regional healthcare system. On my own time I build open-source security and network tools, and I'm looking for software engineering roles.
 
-</div>
+**[h4ch1.net](https://h4ch1.net)** · [LinkedIn](https://linkedin.com/in/mauro-hernandez-rico) · [h4ch1net@gmail.com](mailto:h4ch1net@gmail.com)
 
----
+## Projects
 
-IT Apprentice (Systems Administrator), studying CS and CIS. I write Python tools that run in production, compete in CTFs, and work on personal projects in between.
+- **[sentryd](https://github.com/H4ch1Net/sentryd)** reads network traffic, flags attacks with rules you can check, and shows the evidence behind every alert. Python, FastAPI, SQLite.
+- **[Lunar Landing Site Navigator](https://github.com/H4ch1Net/lunar-landing-site-navigator)** compares lunar south pole landing sites by when they can see the Sun and Earth. Built in a weekend with my team for NASA Space Apps 2026. TypeScript, Python. [Try it](https://shackleton-ridge.netlify.app)
+- **[Recurse](https://github.com/H4ch1Net/Recurse)** is a study app with spaced repetition and a simulated Cisco console. JavaScript, React. [Try it](https://recurse-2ndl.netlify.app)
+- **[Argus](https://github.com/H4ch1Net/argus)** plots aircraft, ships, satellites and earthquakes on a live globe, in a browser or a terminal. Built on [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) by Bilawal Sidhu. JavaScript, CesiumJS.
+- **[switch-vis](https://github.com/H4ch1Net/switch-vis-v2)** draws a real switch's front panel from live SNMP, SSH or serial data. Python.
+- **[KS Light](https://github.com/H4ch1Net/ks-led-controller)** controls Bluetooth lamps without the vendor's app. Flutter, Kotlin, Python.
+- **[Bagley](https://github.com/H4ch1Net/bagley-assistant)** is an assistant that runs a language model on your own computer and asks before it changes anything. Python.
+- **[Nexus](https://github.com/H4ch1Net/Nexus)** is an offline toolkit for CTFs: ciphers, image metadata and logs. Python.
 
----
+The first seven were built with AI assistance, and Nexus had it for later cleanup and tests. Captures and write-ups are on [h4ch1.net](https://h4ch1.net/#work).
 
-## Experience
+## Results
 
-**Systems Administrator** @ a regional healthcare system *(2025 – Present)*
-- Built NERD, a Python CLI replacing spreadsheets for tracking a large fleet of switches, routers, and other network hardware. Full CRUD, JSON-backed, zero external libraries.
-- Building a real-time Cisco port monitor: threaded ICMP pings, color-coded ASCII output for the network team.
-- Multiple production tools shipped in the first couple months, all on Python stdlib to avoid install friction on segmented enterprise infrastructure.
+- 1st in the college division and 3rd of 143 teams overall, Inland Empire Mayors Cyber Cup 2025
+- National Cyber League: Diamond tier and top 3% in the [Fall 2024 team game](https://cyberskyline.com/verify/8N631HG39DG2), and Diamond tier in the [Fall 2025 individual game](https://cyberskyline.com/verify/P0GK5KL1N4VA)
+- Team MVP, NASA NCAS 2026
+- [CompTIA A+](https://cp.certmetrics.com/comptia/en/public/verify/credential/NXCDHT0Y8JFE20DJ), TestOut PC Pro, Network Pro and Security Pro
 
-**IT Desktop Technician** @ a regional healthcare system *(2024 – 2025)*
-- Wrote a PowerShell imaging script with AD group selection and software profiles, cutting an 8-hour process to parallel, fire-and-forget jobs.
-- AD object management, Group Policy, and daily ticket support across clinical and admin departments.
+## At work
 
-**IT Service Desk** @ a regional healthcare system *(2024)*
-- High-volume daily ticket support across clinical and admin departments.
+- Built an interactive PowerShell tool that took workstation imaging from at most 4 computers in 8 hours to up to 16 at once in 3 to 4 hours.
+- Co-built NERD with another apprentice, a Python command line for tracking network equipment.
+- Helped deploy Cisco firmware and configurations to switches and access points for a new building.
 
----
-
-## Skills
-
-**Security**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-004088?style=flat&logo=nmap&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white)
-
-**Languages & Tools**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-**Domains:** Network Analysis · OSINT · Web Exploitation · Reverse Engineering · Cryptography · Log Analysis · Forensics · Vulnerability Assessment
-
----
-
-## Honors
-
-| | Award | Details |
-|---|---|---|
-| 🥇 | IE Mayors Cyber Cup 2025 | 1st in Inland Empire colleges, 3rd overall / 143 teams |
-| 🏆 | NASA NCAS 2026 Team MVP | Autonomous rover competition |
-| 💎 | NCL Diamond | Top 3% Fall 2024 Team Game |
-| 💎 | NCL Diamond | Fall 2025 Individual |
-
----
-
-## Certifications
-
-CompTIA A+ CE · PC Pro · Network Pro · Security Pro
-
----
-
-President, my college's cyber competition team · Bilingual (English / Spanish)
-</content>
+I'm also president of my college's cyber competition team, and I speak English and Spanish.
