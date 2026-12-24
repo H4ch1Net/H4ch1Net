@@ -12,7 +12,7 @@ I'm Mauro, a computer science student and an IT apprentice in the systems admini
 ## Projects
 
 - **[sentryd](https://github.com/H4ch1Net/sentryd)** reads network traffic, flags attacks with rules you can check, and shows the evidence behind every alert. Python, FastAPI, SQLite.
-- **[Lunar Landing Site Navigator](https://github.com/H4ch1Net/lunar-landing-site-navigator)** compares lunar south pole landing sites by when they can see the Sun and Earth. Built in a weekend for NASA Space Apps 2026. TypeScript, Python. [Try it](https://shackleton-ridge.netlify.app)
+- **[Lunar Landing Site Navigator](https://github.com/H4ch1Net/lunar-landing-site-navigator)** compares lunar south pole landing sites by when they can see the Sun and Earth. Built solo in a weekend for NASA Space Apps 2026. TypeScript, Python. [Try it](https://shackleton-ridge.netlify.app)
 - **[Recurse](https://github.com/H4ch1Net/Recurse)** is a study app with spaced repetition and a simulated Cisco console. JavaScript, React. [Try it](https://recurse-2ndl.netlify.app)
 - **[Argus](https://github.com/H4ch1Net/argus)** plots aircraft, ships, satellites and earthquakes on a live globe, in a browser or a terminal. Built on [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) by Bilawal Sidhu. JavaScript, CesiumJS.
 - **[switch-vis](https://github.com/H4ch1Net/switch-vis-v2)** draws a real switch's front panel from live SNMP, SSH or serial data. Python.
