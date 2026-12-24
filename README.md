@@ -5,14 +5,14 @@
   </picture>
 </a>
 
-I'm Mauro, a computer science student and an IT apprentice in the systems administration rotation at a regional healthcare system. On my own time I build open-source security and network tools, and I'm looking for software engineering roles.
+I'm Mauro, a computer science student and an IT apprentice in the systems administration rotation at a regional healthcare system. On my own time I build open-source security and network tools, and I'm looking for a software engineering internship for summer 2027.
 
 **[h4ch1.net](https://h4ch1.net)** · [LinkedIn](https://linkedin.com/in/mauro-hernandez-rico) · [h4ch1net@gmail.com](mailto:h4ch1net@gmail.com)
 
 ## Projects
 
 - **[sentryd](https://github.com/H4ch1Net/sentryd)** reads network traffic, flags attacks with rules you can check, and shows the evidence behind every alert. Python, FastAPI, SQLite.
-- **[Lunar Landing Site Navigator](https://github.com/H4ch1Net/lunar-landing-site-navigator)** compares lunar south pole landing sites by when they can see the Sun and Earth. Built in a weekend with my team for NASA Space Apps 2026. TypeScript, Python. [Try it](https://shackleton-ridge.netlify.app)
+- **[Lunar Landing Site Navigator](https://github.com/H4ch1Net/lunar-landing-site-navigator)** compares lunar south pole landing sites by when they can see the Sun and Earth. Built in a weekend for NASA Space Apps 2026. TypeScript, Python. [Try it](https://shackleton-ridge.netlify.app)
 - **[Recurse](https://github.com/H4ch1Net/Recurse)** is a study app with spaced repetition and a simulated Cisco console. JavaScript, React. [Try it](https://recurse-2ndl.netlify.app)
 - **[Argus](https://github.com/H4ch1Net/argus)** plots aircraft, ships, satellites and earthquakes on a live globe, in a browser or a terminal. Built on [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) by Bilawal Sidhu. JavaScript, CesiumJS.
 - **[switch-vis](https://github.com/H4ch1Net/switch-vis-v2)** draws a real switch's front panel from live SNMP, SSH or serial data. Python.
@@ -33,6 +33,6 @@ The first seven were built with AI assistance, and Nexus had it for later cleanu
 
 - Built an interactive PowerShell tool that took workstation imaging from at most 4 computers in 8 hours to up to 16 at once in 3 to 4 hours.
 - Co-built NERD with another apprentice, a Python command line for tracking network equipment.
-- Helped deploy Cisco firmware and configurations to switches and access points for a new building.
+- Helped deploy switches and wireless access points in a new building.
 
 I'm also president of my college's cyber competition team, and I speak English and Spanish.
