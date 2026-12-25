@@ -17,7 +17,7 @@ I'm Mauro, a computer science student and an IT apprentice in the systems admini
 - **[Argus](https://github.com/H4ch1Net/argus)** plots aircraft, ships, satellites and earthquakes on a live globe, in a browser or a terminal. Built on [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) by Bilawal Sidhu. JavaScript, CesiumJS.
 - **[switch-vis](https://github.com/H4ch1Net/switch-vis-v2)** draws a real switch's front panel from live SNMP, SSH or serial data. Python.
 - **[KS Light](https://github.com/H4ch1Net/ks-led-controller)** controls Bluetooth lamps without the vendor's app. Flutter, Kotlin, Python.
-- **[Bagley](https://github.com/H4ch1Net/bagley-assistant)** is an assistant that runs a language model on your own computer and asks before it changes anything. Python.
+- **[Bagley](https://github.com/H4ch1Net/bagley-assistant)** is an assistant that runs a language model on your own computer and asks before it edits a file or runs a command. Python.
 - **[Nexus](https://github.com/H4ch1Net/Nexus)** is an offline toolkit for CTFs: ciphers, image metadata and logs. Python.
 
 The first seven were built with AI assistance, and Nexus had it for later cleanup and tests. Captures and write-ups are on [h4ch1.net](https://h4ch1.net/#work).
